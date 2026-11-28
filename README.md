@@ -34,17 +34,32 @@ I'm continuously improving my programming fundamentals, understanding software a
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+REST APIs · Spring Data JPA · JDBC
 
 ### 🎨 Frontend
 
 ![React](https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 🧪 Testing & Continuous Integration
+
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### 🧰 Tools & Development
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
@@ -52,11 +67,75 @@ I'm continuously improving my programming fundamentals, understanding software a
 
 ## 🚀 Featured Projects
 
+### 📦 Fulvory — B2B Order Processing & Fulfillment Platform
+
+A full-stack wholesale ordering platform that connects customer checkout with supplier inventory, order fulfillment, and delivery records.
+
+**Key Features**
+
+- 🛒 Wholesale product catalog and checkout with server-calculated pricing
+- 📦 Transactional stock reservations that prevent concurrent orders from reserving the same units
+- 🔁 Safe checkout retries using customer-scoped idempotency keys
+- 🚚 Fulfillment tracking from order confirmation and packing through dispatch and receipt
+- 🕒 Stock movement history and audit records
+- 🔐 Customer and supplier access controls, email verification, and password recovery
+- 🧪 Automated tests and a courier simulator for delivery retries and timeouts
+
+**Built With** Java 21 · Spring Boot · Spring Security · PostgreSQL · React · Flyway · Docker · GitHub Actions
+
+**🔗 [View Fulvory Portfolio Showcase](https://github.com/IT-BRYYY/Fulvory-Showcase)**
+
+*The complete source code is maintained in a private repository. The public showcase contains screenshots, technical documentation, and project details.*
+
+---
+
+### 🧾 MeterFlow — Usage-Based Subscription Billing Platform
+
+A multi-tenant billing application that helps software businesses track subscription usage, generate invoices, and explain individual charges to customers.
+
+**Key Features**
+
+- 🔐 Workspace-scoped permissions for owners, billing staff, and customers
+- 🗝️ Usage ingestion with scoped API keys and safe retries for duplicate event submissions
+- 🧾 Invoice generation with versioned plan prices and transactional billing-period closure
+- 🔍 Billing reconciliation for late usage, approved adjustments, and credits
+- 📊 Customer bill estimates, allowance alerts, and invoice questions
+- ✉️ Asynchronous invoice and payment emails using a transactional outbox and RabbitMQ
+- 🧪 Local payment simulation, PostgreSQL integration tests, and Playwright browser tests
+
+**Built With** Java 21 · Spring Boot · Spring Security · PostgreSQL · React · TypeScript · Flyway · RabbitMQ · Docker · GitHub Actions
+
+**🔗 [View MeterFlow Portfolio Showcase](https://github.com/IT-BRYYY/MeterFlow-Showcase)**
+
+*The complete source code is maintained in a private repository. The public showcase contains screenshots, the billing walkthrough, and architecture details.*
+
+---
+
+### 🏘️ Barangay Resident Portal — Capstone Project
+
+A web-based barangay service and community assistance platform developed to support resident services and barangay administrative operations.
+
+**Key Features**
+
+- 🔐 Resident and administrator authentication
+- 📄 Online barangay document requests
+- 🎓 Scholarship and educational assistance management
+- 📢 Barangay announcements and notifications
+- 📝 Community issue reporting and status tracking
+- 🗺️ GPS location-tagged issue reports
+
+**Built With:** Java · Spring Boot · Thymeleaf · PostgreSQL · HTML · CSS · JavaScript · Docker
+
+*Developed as an academic capstone project. Source code is maintained privately.*
+
+---
+
 ### 💰 FinTrack — Personal Finance Management Application
 
 A full-stack personal finance management web application designed to help users track income, manage expenses, organize transactions, and monitor spending through an interactive dashboard.
 
 **Key Features**
+
 - 🔐 User registration, login, and password recovery with email OTP verification
 - 💳 Income and expense transaction management
 - 🏷️ Customizable transaction categories
@@ -72,11 +151,13 @@ A full-stack personal finance management web application designed to help users 
 *The complete source code is maintained in a private repository. The public showcase contains screenshots, technical documentation, and project details.*
 
 ---
+
 ### 📦 StockDesk — Inventory Management Desktop Application
 
 A JavaFX desktop application designed to manage products, track inventory movements, and monitor stock levels using a local SQLite database.
 
 **Key Features**
+
 - 📊 Inventory dashboard with product counts, inventory valuation, and low-stock monitoring
 - 📦 Add, edit, delete, and search products
 - 🔄 Stock IN and Stock OUT with insufficient-stock prevention
@@ -87,23 +168,6 @@ A JavaFX desktop application designed to manage products, track inventory moveme
 **Built With:** Java 21 · JavaFX · SQLite · JDBC · Maven
 
 **🔗 [View StockDesk Source Code & Screenshots](https://github.com/IT-BRYYY/StockDesk.git)**
-
----
-### 🏘️ Barangay Resident Portal — Capstone Project
-
-A web-based barangay service and community assistance platform developed to support resident services and barangay administrative operations.
-
-**Key Features**
-- 🔐 Resident and administrator authentication
-- 📄 Online barangay document requests
-- 🎓 Scholarship and educational assistance management
-- 📢 Barangay announcements and notifications
-- 📝 Community issue reporting and status tracking
-- 🗺️ GPS location-tagged issue reports
-
-**Built With:** Java · Spring Boot · Thymeleaf · PostgreSQL · HTML · CSS · JavaScript · Docker
-
-*Developed as an academic capstone project. Source code is maintained privately.*
 
 ---
 
