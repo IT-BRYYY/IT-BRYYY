@@ -113,23 +113,25 @@ A multi-tenant billing application that helps software businesses track subscrip
 
 ---
 
-### 🏘️ Barangay Resident Portal — Capstone Project
+### 🏘️ Barangay Soro Soro Resident Portal — BSIT Capstone Project
 
-A web-based barangay service and community assistance platform developed to support resident services and barangay administrative operations.
+A resident services portal developed for Barangay Soro-Soro in Biñan City, Laguna. Residents can check requirements before visiting the hall, track applications by reference number, and see when a document is ready for pickup. Barangay staff use the same records to verify requirements, respond to questions, and record collection.
 
 **Key Features**
 
-- 🔐 Resident and administrator authentication
-- 📄 Online barangay document requests
-- 🎓 Scholarship and educational assistance management
-- 📢 Barangay announcements and notifications
-- 📝 Community issue reporting and status tracking
-- 🗺️ GPS location-tagged issue reports
+- 📄 Document-specific checklists for required uploads and originals, with staff review and replacement requests
+- 🔔 Document approval and resident notification saved together in one PostgreSQL transaction
+- 🪪 Barangay ID applications tracked from photo submission through approval, printing, and collection
+- 🎓 Scholarship review with individual file resubmission, in-person verification, and educational assistance announcements
+- 🗺️ GPS-tagged community reports that residents can follow from submission through resolution
+- 📊 Printable transaction registers and CSV exports with service filters and verified scholarship recipients
+- 🧪 22 passing Maven tests and Playwright workflows that verify resident submissions, admin decisions, and saved results after a fresh sign-in
 
-**Built With:** Java · Spring Boot · Thymeleaf · PostgreSQL · HTML · CSS · JavaScript · Docker
+**Built With** Java 21 · Spring Boot · Spring Security · Spring Data JPA · Thymeleaf · PostgreSQL · JavaScript · Docker
 
-*Developed as an academic capstone project. Source code is maintained privately.*
+**🔗 [View Capstone Portfolio Showcase](https://github.com/IT-BRYYY/Barangay-Soro-Soro-Portal-Showcase) · [Open the Live Portal](https://sorosoroservices.com)**
 
+*Developed as a BSIT capstone at Trimex Colleges and deployed on Render. The source code is private. The public showcase includes 15 screenshots with fictional resident data, a request lifecycle diagram, and backend design decisions.*
 ---
 
 ### 💰 FinTrack — Personal Finance Management Application
