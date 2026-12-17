@@ -85,7 +85,7 @@ A resident services portal developed for Barangay Soro-Soro in Biñan City, Lagu
 
 **Built With** Java 21 · Spring Boot · Spring Security · Spring Data JPA · Thymeleaf · PostgreSQL · JavaScript · Docker
 
-**🔗 [View Capstone Portfolio Showcase](https://github.com/IT-BRYYY/Barangay-Soro-Soro-Portal-Showcase) · [Open the Live Portal](https://sorosoroservices.com)**
+**🔗 [View Capstone Portfolio Showcase](https://github.com/IT-BRYYY/Barangay-Soro-Soro-Portal-Showcase)**
 
 *Developed as a BSIT capstone at Trimex Colleges and deployed on Render. The source code is private. The public showcase includes 15 screenshots with fictional resident data, a request lifecycle diagram, and backend design decisions.*
 
